@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         div.container {
+            background-color: salmon;
+            display: flex;
+            flex-flow: row nowrap;
+        }
+
+        div.item {
+            background-color: aqua;
+            border: 1px solid black;
+            text-align: center;
+            flex-basis: 350px;
+            flex-grow: 0;
+
+        }
+
+         div.item2 {
+            background-color: aqua;
+            border: 1px solid black;
+            text-align: center;
+            flex-basis: 350px;
+            flex-shrink: 0;
+
+        }
+
+         div.item3 {
+            background-color: aqua;
+            border: 1px solid black;
+            text-align: center;
+            flex-basis: 350px;
+            flex-grow: 1;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Estudando Flex-grow e Flex-shrink</h1>
+    <p>Por padrão vem como: <br><strong>Flex-shrink = 1</strong>, Que significa que os elementos podem encolher <br><strong>Flex-grow = 0</strong>, Significa que os elementos não podem crescer</p>
+
+    <h3>Flex-grow: 0</h3>
+    <p>Os elementos vão encolher mas não podem crescer</p>
+    <div class="container">
+        <div class="item">A</div>
+        <div class="item">B</div>
+        <div class="item">C</div>
+    </div>
+
+    <h3>Flex-shrink: 0</h3>
+    <p>Os elementos nem vão crescer nem encolher (pois por padrão o Flex-grow ja vem como 0)</p>
+    <div class="container">
+        <div class="item2">A</div>
+        <div class="item2">B</div>
+        <div class="item2">C</div>
+    </div>
+
+    <h3>Flex-grow: 1</h3>
+    <p>Os elementos vão encolher e crescer</p>
+    <div class="container">
+        <div class="item3">A</div>
+        <div class="item3">B</div>
+        <div class="item3">C</div>
+    </div>
+</body>
+</html>
