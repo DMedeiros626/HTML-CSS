@@ -4,6 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        div.container {
+            border: 3px solid blue;
+             display: grid;
+            grid-template-columns: 1fr 4fr 1fr;
+            grid-template-rows: 80px 80px 80px;
+            grid-auto-flow: row;
+            /*Permite inserir um novo elemento com as mesmas proporssões dos que já existem*/
+            grid-auto-rows: 80px;
+            grid-auto-columns: 120px;
+            gap: 5px;
+            place-items: normal normal;
+            place-content: normal normal;
+        }
+
+        div.item {
+            border: 3px solid red;
+            padding: 5px;
+        }
+    </style>
 </head>
 <body>
     <div class="container">
@@ -15,6 +35,8 @@
         <div class="item">F</div>
         <div class="item">G</div>
         <div class="item">H</div>
+        <div class="item">1</div>
+        <div class="item">j</div>
     </div>
 </body>
 </html>
